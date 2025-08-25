@@ -172,7 +172,7 @@ button {
   border: none;
   border-radius: 15px;
   cursor: pointer;
-  font-family: "DM Sans";
+  font-family: "Inter";
 }
 
 button {
@@ -224,7 +224,7 @@ input {
   padding: 7px 12px;
   border: 1px solid #ededed;
   border-radius: 6px;
-  font-family: "DM Sans";
+  font-family: "Inter";
   outline: none;
 }
 input:focus { border: 1px solid #acacac; }
