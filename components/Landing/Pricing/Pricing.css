@@ -1,0 +1,97 @@
+.pricing-section {
+  max-width: 900px;
+  margin: 4rem auto;
+  padding: 0 1rem;
+  text-align: center;
+  color: #333;
+}
+
+.pricing-section h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: #000;
+}
+
+.pricing-cards {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.pricing-card {
+   background: #fff;
+   border: 1px solid #e0e0e0;
+   border-radius: 8px;
+   padding: 2rem;
+   width: 400px;
+   box-shadow: 0 4px 12px rgba(114, 114, 114, 0.15);
+   display: flex;
+   flex-direction: column;
+   color: #3f3f3f;
+   transition: transform 0.2s ease;
+}
+
+.price {
+   width: 100%;
+   font-size: 2.5rem;
+   font-weight: 700;
+   margin: 0.5rem 0;
+   text-align: left;
+   color: #e2aa00;
+}
+
+.price span {
+   font-size: 1rem;
+   font-weight: 400;
+   color: #3f3f3f;
+}
+
+.pricing-card ul {
+   list-style: none;
+   padding: 0;
+   margin: 1rem 0 2rem 0;
+   text-align: left;
+   width: 100%;
+}
+
+.pricing-card ul li {
+   margin-bottom: 0.75rem;
+   padding-left: 1.2rem;
+   position: relative;
+   font-weight: 500;
+}
+
+.pricing-card ul li::before {
+   content: "✓";
+   position: absolute;
+   left: 0;
+   color: #e2aa00;
+   font-weight: 700;
+}
+
+.btn-primary {
+   background-color: #e2aa00;
+   color: #fff;
+}
+
+.btn-primary:hover {
+   background-color: #d39e01;
+}
+
+.note {
+   font-size: 0.85rem;
+   color: #e2aa00;
+   margin-top: 1rem;
+}
+
+@media (max-width: 600px) {
+   .pricing-cards {
+      flex-direction: column;
+      align-items: center;
+   }
+
+   .pricing-card {
+      width: 90%;
+   }
+}
